@@ -1,0 +1,21 @@
+# Normalise line endings to LF in the repo, checkout as-is on Windows
+* text=auto eol=lf
+
+# Markdown — always LF
+*.md text eol=lf
+
+# Python — always LF
+*.py text eol=lf
+
+# JSON / YAML — always LF
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml  text eol=lf
+
+# Setup files (treat as text for diffing)
+*.sto text eol=lf
+
+# Binary — don't touch
+*.ibt binary
+*.png binary
+*.jpg binary

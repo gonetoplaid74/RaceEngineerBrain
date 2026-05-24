@@ -1,0 +1,46 @@
+# ── OS ─────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# ── Personal session data (not for distribution) ───────────────────────
+# Drop your own telemetry and setup files in these folders locally;
+# they won't be committed to the public repo.
+raw/sessions/*
+raw/setups/*
+!raw/sessions/.gitkeep
+!raw/setups/.gitkeep
+
+# ── Large telemetry binary files ───────────────────────────────────────
+*.ibt          # iRacing telemetry binary
+*.sto.bak      # iRacing setup backups
+*.rar
+*.zip
+*.7z
+
+# ── Python ─────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# ── Node (if a UI is added later) ──────────────────────────────────────
+node_modules/
+.env
+.env.local
+
+# ── IDE ────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Obsidian (personal vault config — not needed by consumers) ─────────
+.obsidian/
